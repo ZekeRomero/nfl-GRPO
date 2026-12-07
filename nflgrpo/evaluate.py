@@ -1,6 +1,6 @@
 """Metrics shared by the baselines and the LLM: win rate against the spread,
 profit at -110, calibration, bootstrap confidence intervals, shortcut and
-metamorphic-consistency checks."""
+metamorphic-consistency checks"""
 from __future__ import annotations
 
 import numpy as np
@@ -64,11 +64,6 @@ def ece(conf, won, bins=10):
 
 
 def consistency(picks_by_variant: dict) -> dict:
-    """picks_by_variant: {variant_name: [pick per game]}, must include 'base'.
-    Per variant: of the games where the base prompt got a usable pick, the share
-    where the variant gives the SAME pick. A missing variant pick counts as a
-    change. Games with no base pick are excluded (two blanks are not agreement).
-    Also returns base_valid_rate and n_compared."""
     base = np.array([p or "" for p in picks_by_variant["base"]])
     ok = base != ""
     out = {"n_compared": int(ok.sum()), "base_valid_rate": float(ok.mean())}
