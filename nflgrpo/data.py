@@ -1,13 +1,5 @@
 """Build the pre-game dataset: one row per NFL regular-season game with both
 teams' season-to-date stats (prior games only) and the closing point spread.
-
-Sources (nflverse, free, no API key):
-  games.csv             results + spread_line for every game since 1999
-  stats_team_week_Y.csv weekly team box-score stats
-
-Spread convention (nflverse): spread_line > 0 means the HOME team is favored
-by that many points. result = home_score - away_score.
-Home covers  <=> result > spread_line.   Push <=> result == spread_line.
 """
 from __future__ import annotations
 
