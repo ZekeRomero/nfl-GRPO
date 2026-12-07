@@ -3,10 +3,6 @@
 TRL calls each reward function as f(prompts, completions, **dataset_columns)
 and expects one float per completion. `label` is a dataset column:
 "HOME", "AWAY" or "PUSH".
-
-Design note: an unparseable answer must never score better than a wrong one,
-otherwise the model learns to stop answering. So wrong = 0 and invalid = 0,
-and the format bonus is only paid for a fully valid answer.
 """
 from __future__ import annotations
 
