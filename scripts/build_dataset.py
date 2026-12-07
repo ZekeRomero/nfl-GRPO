@@ -1,6 +1,6 @@
 """Download nflverse data and write the pre-game prompt dataset.
 
-  python scripts/build_dataset.py            # 2010-2025, writes data/*.jsonl
+  python scripts/build_dataset.py           
 """
 import argparse
 import json
