@@ -1,7 +1,4 @@
-"""Score the non-LLM baselines on the validation and test seasons.
 
-  python scripts/run_baselines.py
-"""
 import sys
 from pathlib import Path
 
