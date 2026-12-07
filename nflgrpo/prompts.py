@@ -1,9 +1,4 @@
 """Turn a dataset row into a chat prompt, plus metamorphic variants.
-
-By default team names and the season year are hidden ("Team A at Team B").
-Reason: a pretrained LLM may simply remember who won "KC at BUF, week 11,
-2023". Anonymising forces it to use the stats, and makes the 2023-2025 test
-seasons a fair test even if they are inside the model's training data.
 """
 from __future__ import annotations
 
@@ -71,15 +66,15 @@ def messages(row, **kw):
             {"role": "user", "content": user_prompt(row, **kw)}]
 
 
-# Metamorphic variants: the correct pick is identical for every one of these,
-# so a model that reasons from the stats should give the same HOME/AWAY answer.
+#Metamorphic variants: the correct pick is identical for every one of these,
+#so a model that reasons from the stats should give the same HOME/AWAY answer.
 VARIANTS = {
     "base": {},
-    "renamed": {"names": ("Team X", "Team Y")},           # labels changed
-    "names_swapped": {"names": ("Team B", "Team A")},      # labels swapped
-    "home_first": {"home_first": True},                   # stat block order flipped
-    "real_names": {"anonymize": False},                   # real team abbreviations
-    "real_names_season": {"anonymize": False, "show_season": True},  # memorisation probe
+    "renamed": {"names": ("Team X", "Team Y")},          
+    "names_swapped": {"names": ("Team B", "Team A")},      
+    "home_first": {"home_first": True},                   
+    "real_names": {"anonymize": False},                 
+    "real_names_season": {"anonymize": False, "show_season": True}, 
 }
 
 
