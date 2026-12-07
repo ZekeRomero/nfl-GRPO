@@ -1,17 +1,4 @@
-"""Analyse saved GRPO runs: strict re-scoring, paired tests, calibration,
-reasoning audit, and figures.
 
-  python scripts/analyze_runs.py RUNS_DIR OUT_DIR [SUFFIX]
-
-RUNS_DIR must contain win_300steps_<SUFFIX>/ and brier_300steps_<SUFFIX>/ (default v2) as written by
-notebooks/train_grpo.ipynb.
-
-Why "strict": the prompt shows the format as
-    <pick>HOME</pick> or <pick>AWAY</pick>
-and many answers copy that line verbatim. The training-time parser takes the
-LAST pick tag, so a copied template was scored as a real pick. Strict scoring
-counts an answer only if it has exactly one pick tag naming exactly one side.
-"""
 import json
 import re
 import sys
