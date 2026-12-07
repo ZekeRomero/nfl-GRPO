@@ -1,7 +1,3 @@
-"""Sanity checks: no feature uses the game's own result, and rewards behave.
-
-  python scripts/check_leakage.py
-"""
 import sys
 from pathlib import Path
 
