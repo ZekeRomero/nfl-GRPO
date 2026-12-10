@@ -1,0 +1,4 @@
+,answers,distinct_reasoning_texts,numbers_per_answer,pct_numbers_found_in_prompt,answers_with_explicit_claim_and_single_pick,pct_pick_matches_claim,mean_words
+untrained,672.0,487.0,0.64,64.04,282.0,28.01,50.37
+win,672.0,289.0,1.06,99.58,66.0,15.15,40.82
+brier,672.0,226.0,0.14,86.46,82.0,3.66,32.15
