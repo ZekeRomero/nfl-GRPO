@@ -15,7 +15,7 @@ from nflgrpo.prompts import user_prompt  # noqa: E402
 
 RUNS, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
-SUFFIX = sys.argv[3] if len(sys.argv) > 3 else "v2"
+SUFFIX = sys.argv[3] if len(sys.argv) > 3 else "v3"
 W, B = RUNS / f"win_300steps_{SUFFIX}", RUNS / f"brier_300steps_{SUFFIX}"
 feat = pd.read_csv(ROOT / "data" / "games_features.csv").set_index("game_id")
 

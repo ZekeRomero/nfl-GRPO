@@ -1,0 +1,3 @@
+kind,untrained_val,untrained_test,win_val,win_test,brier_val,brier_test
+no pick tag,47,118,0,0,0,3
+single pick,176,554,223,672,223,669

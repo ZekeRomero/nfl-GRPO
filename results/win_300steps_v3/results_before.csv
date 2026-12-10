@@ -1,0 +1,3 @@
+,n_games,invalid,pushes,n_bets,win_rate,win_rate_lo,win_rate_hi,units,roi,roi_lo,roi_hi,beats_breakeven,home_pick_rate,favorite_pick_rate,brier,ece,mean_conf
+untrained_val,223,47,6,170,50.59,43.53,58.24,-5.818181818181827,-3.42,-16.9,11.18,False,2.84,35.8,0.3521487603305785,0.31404958677685924,0.8305785123966941
+untrained_test,672,118,15,539,46.75,42.49,50.83,-57.90909090909091,-10.74,-18.89,-2.95,False,4.87,42.78,0.3846927374301676,0.35726256983240207,0.8357541899441339
